@@ -1,0 +1,19 @@
+{
+  "name": "assetpack-texture-packer-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "assetpack"
+  },
+  "keywords": [],
+  "author": "glebv",
+  "license": "UNLICENSED",
+  "description": "",
+  "devDependencies": {
+    "@assetpack/core": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=20.x"
+  },
+  "type": "module"
+}
